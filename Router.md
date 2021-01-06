@@ -6,7 +6,7 @@ There is a router in Mirele that works outside of the wordpress router. It is qu
 1. Create in the /Route folder a PHP script with any name. Take its initial content from the example below 
 2. Compile network files using DAT, the command for compiling is given below
 
-`php
+```php
 <?php
 
 namespace Mirele\Network;
@@ -41,4 +41,5 @@ class Request_PATH extends Request
     }
 
 }
-`
+```
+<sub><sup><b>Explanation of the code:</b> Creates an AJAX routing point in the PATH path</sup></sub>
